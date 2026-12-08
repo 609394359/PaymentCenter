@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34408.163
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Payment.WebApi", "Payment.WebApi\Payment.WebApi.csproj", "{2EDFA419-9004-49CB-B668-6C1815798B3C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Payment.Services", "Payment.Services\Payment.Services.csproj", "{BDEEF923-2500-4065-ACF1-E14AD709A01D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Payment.LakalaOpen", "Payment.LakalaOpen\Payment.LakalaOpen.csproj", "{F8C31734-1F44-4FF6-B487-6037119C7E77}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2EDFA419-9004-49CB-B668-6C1815798B3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EDFA419-9004-49CB-B668-6C1815798B3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EDFA419-9004-49CB-B668-6C1815798B3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EDFA419-9004-49CB-B668-6C1815798B3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDEEF923-2500-4065-ACF1-E14AD709A01D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDEEF923-2500-4065-ACF1-E14AD709A01D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDEEF923-2500-4065-ACF1-E14AD709A01D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDEEF923-2500-4065-ACF1-E14AD709A01D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8C31734-1F44-4FF6-B487-6037119C7E77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8C31734-1F44-4FF6-B487-6037119C7E77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8C31734-1F44-4FF6-B487-6037119C7E77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8C31734-1F44-4FF6-B487-6037119C7E77}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {919E0D6F-EA6A-4A7F-9758-6F56B300D863}
+	EndGlobalSection
+EndGlobal
