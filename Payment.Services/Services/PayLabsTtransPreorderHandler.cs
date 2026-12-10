@@ -294,7 +294,8 @@ namespace Payment.Services.Services
                 TradeStatus = response.TradeState,
                 TradeStatusDesc = ConvertRefundTradeStatusDesc(response.TradeState),
                 RefundAmount = response.RefundAmount ?? Convert.ToInt64(refund.Amount * 100),
-                TradeTime = response.TradeTime
+                TradeTime = response.TradeTime,
+                ChannelRetDesc = response.ChannelRetDesc,
             };
         }
 
@@ -353,7 +354,7 @@ namespace Payment.Services.Services
                         RfLogNo = result.LogNo,
                         TradeStatus = result.TradeState,
                         TradeStatusDesc = ConvertRefundTradeStatusDesc(result.TradeState),
-                        TradeTime = result.TradeTime
+                        TradeTime = result.TradeTime,
                     }
                 };
             }

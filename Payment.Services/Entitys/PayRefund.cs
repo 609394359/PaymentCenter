@@ -187,6 +187,14 @@ namespace Payment.Services.Entitys
         public string TradeStatusDesc { get; set; }
 
         /// <summary>
+        /// 描述 : 渠道返回的退款描述 
+        /// 空值 : True
+        /// 默认 : 
+        /// </summary>
+        [Display(Name = "渠道返回的退款描述", Order = 0)]
+        public string ChannelRetDesc { get; set; }
+
+        /// <summary>
         /// 描述 : 退款时间 
         /// 空值 : True
         /// 默认 : 

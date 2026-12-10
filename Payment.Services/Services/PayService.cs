@@ -417,6 +417,7 @@ namespace Payment.Services.Services
                 TradeStatusDesc = result.TradeStatusDesc,
                 RefundAmount = result.RefundAmount,
                 TradeTime = result.TradeTime,
+                ChannelRetDesc = result.ChannelRetDesc,
             });
 
             if (!proResult.IsOk)
@@ -471,6 +472,7 @@ namespace Payment.Services.Services
                 TradeStatusDesc = result.TradeStatusDesc,
                 RefundAmount = result.RefundAmount,
                 TradeTime = result.TradeTime,
+                ChannelRetDesc = result.ChannelRetDesc,
             });
             if (!proResult.IsOk)
             {
@@ -713,6 +715,7 @@ namespace Payment.Services.Services
             refund.RfLogNo = dto.RfLogNo;
             refund.TradeStatus = dto.TradeStatus;
             refund.TradeStatusDesc = dto.TradeStatusDesc;
+            refund.ChannelRetDesc = dto.ChannelRetDesc;
 
 
             var db = _db;
@@ -732,6 +735,7 @@ namespace Payment.Services.Services
                     RfLogNo = refund.RfLogNo,
                     TradeStatus = refund.TradeStatus,
                     TradeStatusDesc = refund.TradeStatusDesc,
+                    ChannelRetDesc = refund.ChannelRetDesc,
                 }).ExecuteCommand();
 
 

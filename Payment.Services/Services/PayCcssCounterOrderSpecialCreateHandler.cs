@@ -40,16 +40,17 @@ namespace Payment.Services.Services
         /// 拉卡拉接口
         /// </summary>
         private readonly ILakalaApiService _lakalaApiService;
-
-        public PayCcssCounterOrderSpecialCreateHandler(ILakalaApiService lakalaApiService)
-        {
-            _lakalaApiService = lakalaApiService;
-        }
-
         /// <summary>
         /// 拉卡拉配置
         /// </summary>
         private readonly LakalaOption _lakalaOption;
+
+        public PayCcssCounterOrderSpecialCreateHandler(ILogger<PayCcssCounterOrderSpecialCreateHandler> logger, ILakalaApiService lakalaApiService, LakalaOption lakalaOption)
+        {
+            _logger = logger;
+            _lakalaApiService = lakalaApiService;
+            _lakalaOption = lakalaOption;
+        }
 
         public PayChannel Channel => PayChannel.拉卡拉收银台;
 
@@ -292,7 +293,8 @@ namespace Payment.Services.Services
                 TradeStatus = response.TradeState,
                 TradeStatusDesc = ConvertRefundTradeStatusDesc(response.TradeState),
                 RefundAmount = response.RefundAmount ?? Convert.ToInt64(refund.Amount * 100),
-                TradeTime = response.TradeTime
+                TradeTime = response.TradeTime,
+                ChannelRetDesc = response.ChannelRetDesc,
             };
         }
 

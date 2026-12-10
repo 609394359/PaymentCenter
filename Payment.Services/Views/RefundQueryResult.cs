@@ -90,5 +90,10 @@ namespace Payment.Services.Views
         /// 交易时间
         /// </summary>
         public DateTime? TradeTime { get; set; }
+
+        /// <summary>
+        /// 否  返回描述信息
+        /// </summary>
+        public string ChannelRetDesc { get; set; }
     }
 }

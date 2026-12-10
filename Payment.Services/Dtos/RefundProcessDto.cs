@@ -73,5 +73,13 @@ namespace Payment.Services.Dtos
         /// 交易时间
         /// </summary>
         public DateTime? TradeTime { get; set; }
+
+        /// <summary>
+        /// 描述 : 渠道返回的退款描述 
+        /// 空值 : True
+        /// 默认 : 
+        /// </summary>
+        [Display(Name = "渠道返回的退款描述", Order = 0)]
+        public string ChannelRetDesc { get; set; }
     }
 }
